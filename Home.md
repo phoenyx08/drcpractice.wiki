@@ -10,6 +10,6 @@ Welcome to the drcpractice wiki!
 
 4. Edit env-settings to fit your server configuration
 
-5. Run `php bin/console app:fill-initial-data`
+5. Run `php bin/console app:init
 
 6. Setup cron service of the server to regularly to keep database of the decisions up-to-date
